@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My JavaScript Homework</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0;
+            color: #222;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        .header {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            margin: 0 0 10px;
+            color: #222;
+        }
+
+        .header p {
+            margin: 0;
+            color: #555;
+            font-size: 16px;
+        }
+
+        .homework-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+
+        .homework {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .homework h3 {
+            margin: 0 0 6px;
+            font-size: 18px;
+            color: #222;
+        }
+
+        .homework p {
+            margin: 0;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .btn {
+            background: #0d6efd;
+            color: white;
+            text-decoration: none;
+            padding: 9px 14px;
+            border-radius: 6px;
+            font-size: 14px;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            background: #0b5ed7;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px auto;
+            }
+
+            .homework {
+                display: block;
+            }
+
+            .btn {
+                display: inline-block;
+                margin-top: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>My JavaScript Homework</h1>
+            <p>Click the button to view each homework.</p>
+        </div>
+
+        <div class="homework-list">
+
+            <div class="homework">
+                <div>
+                    <h3>Homework 1 - Validation Functions</h3>
+                    <p>Check number, positive number, decimal, email, and boolean.</p>
+                </div>
+                <a class="btn" href="homework-1-functions/index.html">View</a>
+            </div>
+
+            <div class="homework">
+                <div>
+                    <h3>Homework 2 - Commission Calculator</h3>
+                    <p>Calculate commission by sale amount.</p>
+                </div>
+                <a class="btn" href="homework-2-commission/index.html">View</a>
+            </div>
+
+            <div class="homework">
+                <div>
+                    <h3>Homework 3 - Change Image</h3>
+                    <p>Change picture by clicking buttons.</p>
+                </div>
+                <a class="btn" href="homework-3-change-image/index.html">View</a>
+            </div>
+
+            <div class="homework">
+                <div>
+                    <h3>Homework 4 - Form Validation Auto</h3>
+                    <p>Registration form checks automatically while typing.</p>
+                </div>
+                <a class="btn" href="homework-4-form-validation-auto/index.html">View</a>
+            </div>
+
+            <div class="homework">
+                <div>
+                    <h3>Homework 4B - Form Validation Button</h3>
+                    <p>Form validation by clicking a button.</p>
+                </div>
+                <a class="btn" href="homework-4-form-validation-button/index.html">View</a>
+            </div>
+
+            <div class="homework">
+                <div>
+                    <h3>Homework 5 - Student List Management</h3>
+                    <p>Student list management page.</p>
+                </div>
+                <a class="btn" href="homework-5-list-management/index.html">View</a>
+            </div>
+
+            <div class="homework">
+                <div>
+                    <h3>Homework 6 - Login Authentication</h3>
+                    <p>Static login page with protected page.</p>
+                </div>
+                <a class="btn" href="homework-6-login-authentication/index.html">View</a>
+            </div>
+
+            <div class="homework">
+                <div>
+                    <h3>Homework 7 - University API</h3>
+                    <p>Show university list from API.</p>
+                </div>
+                <a class="btn" href="homework-7-university-api/index.html">View</a>
+            </div>
+
+            <div class="homework">
+                <div>
+                    <h3>Homework 8 - Movie API</h3>
+                    <p>Show movie list from API.</p>
+                </div>
+                <a class="btn" href="homework-8-movie-api/index.html">View</a>
+            </div>
+
+        </div>
+
+        <footer>
+            HTML | CSS | JavaScript | API
+        </footer>
+
+    </div>
+
+</body>
+</html>

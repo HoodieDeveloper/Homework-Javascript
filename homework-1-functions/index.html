@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation Functions</title>
+
+    <link rel="stylesheet" href="style/css/bootstrap.min.css">
+    <script src="style/js/bootstrap.min.js"></script>
+</head>
+<body>
+
+<script>
+    // 1. Check number/integer
+    function checkNumber(str) {
+        const number = Number(str);
+        return str.trim() !== "" && Number.isInteger(number);
+    }
+
+    // 2. Check positive number/integer
+    function checkPositiveNumber(str) {
+        const number = Number(str);
+        return str.trim() !== "" && Number.isInteger(number) && number > 0;
+    }
+
+    // 3. Check decimal
+    function checkDecimal(str) {
+        const number = Number(str);
+        return str.trim() !== "" && !isNaN(number) && str.includes(".");
+    }
+
+    // 4. Check positive decimal
+    function checkPositiveDecimal(str) {
+        const number = Number(str);
+        return str.trim() !== "" && !isNaN(number) && str.includes(".") && number > 0;
+    }
+
+    // 5. Check email
+    function checkEmail(str) {
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        return emailPattern.test(str);
+    }
+
+    // 6. Check boolean
+    function checkBoolean(str) {
+        let value = str.trim().toLowerCase();
+        return value === "true" || value === "false";
+    }
+
+    function showResult(resultId, check, successText, errorText) {
+        let display = document.getElementById(resultId);
+
+        if (check === true) {
+            display.className = "text-success fw-bold";
+            display.innerHTML = successText;
+        } else {
+            display.className = "text-danger fw-bold";
+            display.innerHTML = errorText;
+        }
+    }
+
+    function validateNumber() {
+        let value = document.getElementById("demo1").value;
+        let check = checkNumber(value);
+
+        showResult(
+            "result1",
+            check,
+            "True, it is a number.",
+            "False, it is not a number."
+        );
+    }
+
+    function validatePositiveNumber() {
+        let value = document.getElementById("demo2").value;
+        let check = checkPositiveNumber(value);
+
+        showResult(
+            "result2",
+            check,
+            "True, it is a positive number.",
+            "False, it is not a positive number."
+        );
+    }
+
+    function validateDecimal() {
+        let value = document.getElementById("demo3").value;
+        let check = checkDecimal(value);
+
+        showResult(
+            "result3",
+            check,
+            "True, it is a decimal number.",
+            "False, it is not a decimal number."
+        );
+    }
+
+    function validatePositiveDecimal() {
+        let value = document.getElementById("demo4").value;
+        let check = checkPositiveDecimal(value);
+
+        showResult(
+            "result4",
+            check,
+            "True, it is a positive decimal number.",
+            "False, it is not a positive decimal number."
+        );
+    }
+
+    function validateEmail() {
+        let value = document.getElementById("demo5").value;
+        let check = checkEmail(value);
+
+        showResult(
+            "result5",
+            check,
+            "True, it is a valid email.",
+            "False, it is not a valid email."
+        );
+    }
+
+    function validateBoolean() {
+        let value = document.getElementById("demo6").value;
+        let check = checkBoolean(value);
+
+        showResult(
+            "result6",
+            check,
+            "True, it is a boolean value.",
+            "False, it is not a boolean value."
+        );
+    }
+</script>
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white text-center">
+                    <h2>Validation Functions</h2>
+                </div>
+
+                <div class="card-body">
+
+                    <h4>1. Check Number</h4>
+                    <input class="form-control" type="text" id="demo1" placeholder="Example: 100">
+                    <button class="btn btn-outline-success my-3" onclick="validateNumber()">Check</button>
+                    <p id="result1"></p>
+
+                    <hr>
+
+                    <h4>2. Check Positive Number</h4>
+                    <input class="form-control" type="text" id="demo2" placeholder="Example: 50">
+                    <button class="btn btn-outline-primary my-3" onclick="validatePositiveNumber()">Check</button>
+                    <p id="result2"></p>
+
+                    <hr>
+
+                    <h4>3. Check Decimal</h4>
+                    <input class="form-control" type="text" id="demo3" placeholder="Example: 10.5 or -3.5">
+                    <button class="btn btn-outline-warning my-3" onclick="validateDecimal()">Check</button>
+                    <p id="result3"></p>
+
+                    <hr>
+
+                    <h4>4. Check Positive Decimal</h4>
+                    <input class="form-control" type="text" id="demo4" placeholder="Example: 12.5">
+                    <button class="btn btn-outline-info my-3" onclick="validatePositiveDecimal()">Check</button>
+                    <p id="result4"></p>
+
+                    <hr>
+
+                    <h4>5. Check Email</h4>
+                    <input class="form-control" type="text" id="demo5" placeholder="Example: user@gmail.com">
+                    <button class="btn btn-outline-danger my-3" onclick="validateEmail()">Check</button>
+                    <p id="result5"></p>
+
+                    <hr>
+
+                    <h4>6. Check Boolean</h4>
+                    <input class="form-control" type="text" id="demo6" placeholder="Example: true or false">
+                    <button class="btn btn-outline-dark my-3" onclick="validateBoolean()">Check</button>
+                    <p id="result6"></p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

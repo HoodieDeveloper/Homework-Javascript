@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOL</title>
+   <link rel="stylesheet" href="style/css/bootstrap.min.css">
+   <script src="style/js/bootstrap.min.js"></script>
+   <style>
+        body{
+            background-color: #f8f9fa;
+        }
+        .container{
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+   </style>
+ <script>
+        function imgChange(imgname){
+            document.getElementById('myImg'). src="img/"+imgname+'.jpg';
+        }
+    </script>
+</head>
+<body>
+   
+    <div class="container my-5">
+        <div class="text-center">
+            <img id="myImg" src="img/4.jpg" width="400" height="500">
+                <div class="p-4">
+                    <button class="btn btn-outline-primary" onclick="imgChange(4)">PIC 1</button> |  <button class="btn btn-outline-success" onclick="imgChange(2)">PIC 2</button> | <button class="btn btn-outline-danger" onclick="imgChange(3)">PIC 3</button>
+                </div>
+        </div>
+    </div>
+</body>
+</html>

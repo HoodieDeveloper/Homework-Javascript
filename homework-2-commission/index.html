@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commission Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Commission Calculator</h1>
+
+    <div class="box">
+      <label for="sale">Enter Sale Amount</label>
+      <input type="number" id="sale" placeholder="Enter sale amount">
+
+      <button onclick="calculateCommission()">Calculate</button>
+
+      <div id="result"></div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Sale Condition</th>
+          <th>Commission Rate</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Sale ≥ 6,000,000</td>
+          <td>10%</td>
+        </tr>
+        <tr>
+          <td>Sale ≥ 3,000,000</td>
+          <td>5%</td>
+        </tr>
+        <tr>
+          <td>Sale ≥ 1,500,000</td>
+          <td>3%</td>
+        </tr>
+        <tr>
+          <td>Sale &lt; 1,500,000</td>
+          <td>1%</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
